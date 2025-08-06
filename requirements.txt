@@ -1,0 +1,4 @@
+setuptools
+twine
+wheel
+sm-env-read
